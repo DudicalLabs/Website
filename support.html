@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dudical Support</title>
+  <meta name="description" content="Contact Dudical support for customer questions, bug reports, and app assistance.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Permanent+Marker&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="backdrop" aria-hidden="true"></div>
+  <div class="scroll-frame">
+    <div class="site-shell legal-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html" aria-label="Dudical home">
+          <span class="brand-mark">D</span>
+          <span class="brand-text">Dudical</span>
+        </a>
+      </header>
+
+      <main class="legal-page reveal">
+        <p class="eyebrow">Support</p>
+        <h1>Need help with a Dudical app?</h1>
+        <p class="lead">
+          Use the support form below and Dudical will open a structured email draft with the details needed to
+          respond faster.
+        </p>
+
+        <section class="legal-card support-intro-card">
+          <h2>Best way to reach support</h2>
+          <p>The support form is the primary support path for Dudical apps. It helps organize your request with the app name, issue type, device details, and steps to reproduce.</p>
+          <p>If the form cannot open your email client, you can still contact Dudical directly at <a href="mailto:help@dudical.co">help@dudical.co</a>.</p>
+        </section>
+
+        <section class="legal-card support-form-card">
+          <div class="support-card-header">
+            <h2>Start a support request</h2>
+            <p>Fields marked required must be completed before the email draft can be created.</p>
+          </div>
+
+          <form id="support-form" class="support-form" novalidate>
+            <div class="support-form-grid">
+              <label class="form-field">
+                <span>Name <strong>*</strong></span>
+                <input type="text" name="name" autocomplete="name" required>
+              </label>
+
+              <label class="form-field">
+                <span>Email <strong>*</strong></span>
+                <input type="email" name="email" autocomplete="email" required>
+              </label>
+
+              <label class="form-field">
+                <span>What app is this about? <strong>*</strong></span>
+                <select name="app" required>
+                  <option value="">Select an app</option>
+                  <option>General Support</option>
+                  <option>Launchpad Utility</option>
+                  <option>Creative Tooling</option>
+                  <option>Micro App Series</option>
+                </select>
+              </label>
+
+              <label class="form-field">
+                <span>What is this about? <strong>*</strong></span>
+                <select name="category" required>
+                  <option value="">Select a category</option>
+                  <option>Bug Report</option>
+                  <option>Account / Access Issue</option>
+                  <option>Billing / Purchase Issue</option>
+                  <option>Feature Request</option>
+                  <option>General Question</option>
+                </select>
+              </label>
+
+              <label class="form-field">
+                <span>Device model</span>
+                <input type="text" name="device" placeholder="iPhone 15 Pro">
+              </label>
+
+              <label class="form-field">
+                <span>OS version</span>
+                <input type="text" name="osVersion" placeholder="iOS 18.2">
+              </label>
+
+              <label class="form-field">
+                <span>App version</span>
+                <input type="text" name="appVersion" placeholder="1.0.0">
+              </label>
+
+              <label class="form-field form-field-full">
+                <span>Steps to reproduce</span>
+                <textarea name="steps" rows="4" placeholder="1. Open the app&#10;2. Tap ...&#10;3. The issue appears"></textarea>
+              </label>
+            </div>
+
+            <label class="form-field form-field-full">
+              <span>Message / description <strong>*</strong></span>
+              <textarea name="message" rows="6" placeholder="Describe the issue, question, or request in as much detail as you can." required></textarea>
+            </label>
+
+            <div class="form-actions">
+              <button class="button button-primary" type="submit">Create Support Email</button>
+              <p class="form-help">This will open your default mail app with a prefilled message to <a href="mailto:help@dudical.co">help@dudical.co</a>.</p>
+            </div>
+
+            <p id="support-form-status" class="form-status" aria-live="polite"></p>
+          </form>
+        </section>
+
+        <section class="legal-card">
+          <h2>Response expectations</h2>
+          <p>Dudical reviews support requests as soon as reasonably possible. Complete details usually lead to faster replies, especially for bug reports and access issues.</p>
+          <p>If your request is time-sensitive, include the app name, your device, your OS version, and the exact steps that led to the issue.</p>
+        </section>
+
+        <section class="legal-card">
+          <h2>Common issues and FAQ</h2>
+          <p><strong>Bug report:</strong> include what you expected to happen, what actually happened, and whether the issue can be reproduced consistently.</p>
+          <p><strong>Account or access issue:</strong> include the email address associated with the app or purchase, but do not send sensitive passwords.</p>
+          <p><strong>Billing or purchase issue:</strong> include the app name, purchase date, and the problem you are seeing so Dudical can point you in the right direction.</p>
+          <p><strong>Consulting or business question:</strong> use <a href="mailto:steven@dudical.co">steven@dudical.co</a> instead of the support form.</p>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
