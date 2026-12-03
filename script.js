@@ -9,7 +9,7 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
         observer.unobserve(entry.target);
       }
     });
-  }, { threshold: 0.18 });
+  }, { threshold: 0 });
 
   revealElements.forEach((element) => observer.observe(element));
 } else {
